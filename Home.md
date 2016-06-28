@@ -4,9 +4,10 @@ It describes the installation and use of the [ALMA Print Extension](https://gith
 
 ![APE Logo](https://raw.githubusercontent.com/UB-Mannheim/ape/master/html/img/APE_Logo_red.png)
 
-Features:
+Main Features:
 - PHP based
 - CUPS integration
 - Webinterface
 
-[...]
+Screenshots:
+[ALMA Print Extension](https://github.com/UB-Mannheim/ape/wiki/Screenshots)
