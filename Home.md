@@ -7,7 +7,4 @@ It describes the installation and use of the [ALMA Print Extension](https://gith
 Main Features:
 - PHP based
 - CUPS integration
-- Webinterface
-
-Screenshots:
-[ALMA Print Extension](https://github.com/UB-Mannheim/ape/wiki/Screenshots)
+- Webinterface ([Screenshots](https://github.com/UB-Mannheim/ape/wiki/Screenshots))
